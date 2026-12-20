@@ -1,4 +1,10 @@
-# Scripts
+# Unitard Scripts
+
+## Data source
+
+The dataset (`Unitard Club - Sheet1.csv`) is pulled from [unitard.io](https://www.unitard.io/), which tracks startups that lost "unicorn" ($1B+) status — a "Unitard."
+
+## Scripts
 
 All scripts read `Unitard Club - Sheet1.csv` (columns A-J) and take the CSV path as their first argument. Most accept `--plot PATH` to choose the output image and `--show` to also open it in a window.
 
